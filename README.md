@@ -1,4 +1,3 @@
-<!-- fallback_smartcontractaigenerator_20261220164737_33607 -->
 
 # smartcontractaigenerator
 
